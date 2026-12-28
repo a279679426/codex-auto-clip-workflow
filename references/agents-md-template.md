@@ -2,8 +2,7 @@
 
 Drop a file like this at your project root. The agent reads it as long-term
 context to understand the goal, folder layout, pipeline, and — most importantly —
-the **acceptance criteria** it should grade its own output against. Adapted from
-@xilo2991's template; English with key Chinese terms preserved.
+the **acceptance criteria** it should grade its own output against.
 
 ```markdown
 # AGENTS.md

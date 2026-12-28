@@ -10,7 +10,7 @@ description: >-
   video's structure/rhythm", batch-edit or auto-edit video with AI, build a
   reference-based auto-clipping pipeline, or set up an AGENTS.md-driven editing
   workflow. Good for volume "混剪" content (e-commerce, promo, montage Vlog), not
-  for hand-crafted originals. Distilled from @xilo2991's workflow.
+  for hand-crafted originals.
 ---
 
 # Codex Auto Clip Workflow
