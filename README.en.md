@@ -19,6 +19,8 @@ Try this brief. “Use only these three product clips. Plan a 15-second vertical
 
 ## Usage notes
 
+Checked the skill name, description and two reference files. Editing and CapCut import remain untested.
+
 The repository provides instructions, templates and prompts. Cutting, voice production and draft export depend on local FFmpeg, a speech service and a compatible editor.
 
 ## Files and resources
