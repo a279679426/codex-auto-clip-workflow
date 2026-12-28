@@ -1,6 +1,8 @@
 # Codex 自动剪辑工作流
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/codex-auto-clip-workflow.html)
+
+## 怎么让 Codex 按分镜从自有素材中选片并准备剪映草稿？
 
 把短视频剪辑写成可重复的制作步骤。先标出镜头长度，再从自己的素材库中挑选画面，衔接字幕、配音与剪映草稿。
 

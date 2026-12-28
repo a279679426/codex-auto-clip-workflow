@@ -1,6 +1,8 @@
 # Codex Auto-Clip Workflow
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/codex-auto-clip-workflow.html)
+
+## How do I turn a shot list into a CapCut draft with Codex and my own clips?
 
 Plan repeatable short-form edits. Map shot lengths, select footage from your library, then align narration and captions before preparing an editable Jianying draft.
 
